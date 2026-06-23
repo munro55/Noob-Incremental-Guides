@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noob Incremental Guides</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0a1628;
+      --panel:     #0d2044;
+      --border:    #1a3a6e;
+      --accent1:   #e8344a; /* red - Other Info */
+      --accent2:   #d44faa; /* pink - Prestige */
+      --link:      #5bc8f5;
+      --link-hover:#ffffff;
+      --text:      #c8dff5;
+      --muted:     #7aa3cc;
+      --gold:      #f5c842;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Exo 2', sans-serif;
+      min-height: 100vh;
+      padding: 2rem 1rem 4rem;
+    }
+
+    /* ── Header ── */
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(1.6rem, 4vw, 2.8rem);
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.4rem;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* ── Grid layout ── */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: 0 auto 3rem;
+    }
+
+    /* ── Panel ── */
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem 1.25rem;
+    }
+    .panel-title {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 0.3rem;
+    }
+    .panel-title.red  { color: var(--accent1); }
+    .panel-title.pink { color: var(--accent2); }
+
+    .panel-sub {
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+    }
+
+    /* ── Button grid inside panel ── */
+    .btn-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.55rem;
+    }
+    .btn-grid.single-col {
+      grid-template-columns: 1fr;
+    }
+
+    .guide-btn {
+      display: block;
+      text-align: center;
+      padding: 0.55rem 0.5rem;
+      border: 1px solid var(--link);
+      border-radius: 5px;
+      color: var(--link);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .guide-btn:hover {
+      background: var(--link);
+      color: var(--bg);
+      border-color: var(--link);
+      box-shadow: 0 0 10px rgba(91,200,245,0.4);
+    }
+
+    /* ── Team section ── */
+    .team-section {
+      max-width: 900px;
+      margin: 0 auto 2rem;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem 1.5rem;
+    }
+    .team-section h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .team-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.35rem 1.5rem;
+    }
+    .team-list li {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .team-list li strong {
+      color: var(--text);
+    }
+
+    /* ── Trello link ── */
+    .trello-section {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .trello-section h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1rem;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+    .trello-section a {
+      color: var(--link);
+      font-size: 0.85rem;
+      word-break: break-all;
+    }
+    .trello-section a:hover { color: var(--link-hover); }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Noob Incremental Guides</h1>
+    <p>Your complete reference for every prestige, mechanic, and upgrade</p>
+  </header>
+
+  <div class="grid">
+
+    <!-- Other Info -->
+    <div class="panel">
+      <div class="panel-title red">Other Info</div>
+      <div class="panel-sub">Click to jump to the page</div>
+      <div class="btn-grid">
+        <a class="guide-btn" href="pages/guild.html">Guild</a>
+        <a class="guide-btn" href="pages/tiers.html">Tiers</a>
+        <a class="guide-btn" href="pages/upgrade-trees.html">Upgrade Trees</a>
+        <a class="guide-btn" href="pages/enchant-shards.html">Enchant Shards</a>
+        <a class="guide-btn" href="pages/tiers.html">Tiers</a>
+        <a class="guide-btn" href="pages/quests.html">Quests</a>
+        <a class="guide-btn" href="pages/prisms.html">Prisms</a>
+        <a class="guide-btn" href="pages/minions.html">Minions</a>
+        <a class="guide-btn" href="pages/factories.html">Factories</a>
+        <a class="guide-btn" href="pages/equipment.html">Equipment</a>
+        <a class="guide-btn" href="pages/tycoon.html">Tycoon</a>
+        <a class="guide-btn" href="pages/hacker-points.html">Hacker Points</a>
+        <a class="guide-btn" href="pages/useful-links.html">Useful Links</a>
+      </div>
+    </div>
+
+    <!-- Prestige Guides -->
+    <div class="panel">
+      <div class="panel-title pink">Prestige Guides</div>
+      <div class="panel-sub">Click to jump to the page</div>
+      <div class="btn-grid">
+        <a class="guide-btn" href="pages/prestige-0-1.html">Prestige 0-1</a>
+        <a class="guide-btn" href="pages/prestige-1-2.html">Prestige 1-2</a>
+        <a class="guide-btn" href="pages/prestige-2-3.html">Prestige 2-3</a>
+        <a class="guide-btn" href="pages/prestige-3-4.html">Prestige 3-4</a>
+        <a class="guide-btn" href="pages/prestige-4-5.html">Prestige 4-5</a>
+        <a class="guide-btn" href="pages/prestige-5-6.html">Prestige 5-6</a>
+        <a class="guide-btn" href="pages/prestige-6-7.html">Prestige 6-7</a>
+        <a class="guide-btn" href="pages/prestige-7-8.html">Prestige 7-8</a>
+        <a class="guide-btn" href="pages/prestige-8-9.html">Prestige 8-9</a>
+        <a class="guide-btn" href="pages/prestige-9-10.html">Prestige 9-10</a>
+        <a class="guide-btn" href="pages/prestige-10-plus.html">Prestige 10+</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Team -->
+  <div class="team-section">
+    <h2>The team behind Noob Incremental Guides</h2>
+    <ul class="team-list">
+      <li><strong>pixel</strong> – Team Leader, Networking Lead, Quality Control</li>
+      <li><strong>blizz_rdd</strong> – Team Assistant, Head of Designs, Quality Control</li>
+      <li><strong>15kTraitors</strong> – Team Member, Services Information, Quality Control</li>
+      <li><strong>Leinstercharlie09</strong> – Team Member, Services Information</li>
+      <li><strong>ZizzyRBG</strong> – Team Member, Services Information</li>
+      <li><strong>it1557</strong> – Team Member, Services Information</li>
+      <li><strong>MunroRblx</strong> – Team Member, Services Information, Scripting, Quality Control</li>
+      <li><strong>Othalian</strong> – Team Member, Design Support</li>
+      <li><strong>IDoNotBelieveInNames</strong> – Team Member, Design Support</li>
+    </ul>
+  </div>
+
+  <!-- Trello -->
+  <div class="trello-section">
+    <h2>Go to the Trello for more info!</h2>
+    <a href="https://trello.com/b/OZj7yj10/noob-incremental-trello" target="_blank">
+      https://trello.com/b/OZj7yj10/noob-incremental-trello
+    </a>
+  </div>
+
+</body>
+</html>
