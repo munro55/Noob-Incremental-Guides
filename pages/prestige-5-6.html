@@ -5,35 +5,88 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prestige 5-6 – Noob Incremental Guides</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e;
-      --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc;
-    }
-    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1rem 4rem; }
-    .back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .back:hover { color: #fff; }
-    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 900; color: var(--accent); margin-bottom: 0.5rem; }
-    .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
-    .placeholder {
-      max-width: 700px;
-      background: var(--panel); border: 1px dashed var(--border); border-radius: 8px;
-      padding: 3rem 2rem; text-align: center; color: var(--muted);
-    }
-    .placeholder p { margin-bottom: 0.5rem; }
-    .placeholder .note { font-size: 0.8rem; opacity: 0.6; margin-top: 1rem; }
+    :root { --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e; --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc; --green: #4caf50; --yellow: #f5c842; --red: #e8344a; }
+    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1.5rem 5rem; max-width: 900px; margin: 0 auto; }
+    a.back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    a.back:hover { color: #fff; }
+    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 900; color: var(--accent); margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; font-weight: 600; color: var(--yellow); margin: 2rem 0 0.6rem; font-style: italic; text-decoration: underline; }
+    p { line-height: 1.65; margin-bottom: 0.6rem; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; margin-bottom: 0.8rem; }
+    ul li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.3rem; }
+    .top-grid { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: start; margin-bottom: 1rem; }
+    .prestige-box { background: #000; border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem; min-width: 210px; font-size: 0.82rem; line-height: 1.7; text-align: center; }
+    .prestige-box .title { color: var(--link); font-family: 'Orbitron', sans-serif; font-size: 0.9rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .prestige-box .automates { color: var(--green); }
+    .prestige-box .unlocks { color: var(--yellow); }
+    .prestige-box .multipliers { color: #d44faa; }
+    .prestige-box .req { color: var(--text); margin-top: 0.5rem; }
+    .prestige-box .req span { color: var(--green); font-weight: 700; }
+    .note-italic { font-style: italic; color: var(--muted); font-size: 0.85rem; }
+    @media (max-width: 600px) { .top-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <a class="back" href="../index.html">← Back to Home</a>
-  <h1>Prestige 5-6</h1>
-  <p class="subtitle">Noob Incremental Guides</p>
-  <div class="placeholder">
-    <p>📝 This page is coming soon.</p>
-    <p>Content for <strong>Prestige 5-6</strong> will be added here.</p>
-    <p class="note">Edit pages/prestige-5-6.html to add your guide content.</p>
+  <h1>Prestige 5 - 6 Guide (1e535 Oof)</h1>
+
+  <div class="top-grid">
+    <div>
+      <h2>What's New</h2>
+      <ul>
+        <li>Automation for Farmer Noob</li>
+        <li>More Cash Upgrades</li>
+        <li>Tiers + Tiers Awakening</li>
+        <li>Equipment</li>
+        <li>Affording Archer Noob</li>
+      </ul>
+    </div>
+    <div class="prestige-box">
+      <div class="title">Prestige 5</div>
+      <div class="automates">[AUTOMATES] Blaze Gain</div>
+      <div class="unlocks">[UNLOCKS] Wheat + Wheat Converter</div>
+      <div class="unlocks">[UNLOCKS] Bread + Bread Upg.</div>
+      <div class="unlocks">[UNLOCKS] Advanced Rune</div>
+      <div class="multipliers">x1 Tier Bulk → x2 Tier Bulk</div>
+      <div class="multipliers">x1 Tier Luck → x3 Tier Luck</div>
+      <div class="multipliers">x25 Cash</div>
+      <div class="multipliers">x15 Blaze → x75 Blaze</div>
+      <div class="multipliers">x75 Fire → x250 Fire</div>
+      <div class="multipliers">x800 Rebirth → x10k Rebirth</div>
+      <div class="multipliers">x25k Oof → x500k Oof</div>
+      <div class="req">Requirement: <span>1.0e535 Oof</span></div>
+    </div>
   </div>
+
+  <h2>Tiers + Tiers Awakening</h2>
+  <ul>
+    <li>Rolling tiers are completely rng based, giving you a higher boost for each higher tier.</li>
+    <li>Doing a 'Tier Awakening' gives you an additional buff, which also increases based on tier level.</li>
+    <li>Try and get tier awakening 1 at the very least to get cash boost which will be needed.</li>
+  </ul>
+  <p class="note-italic">*Image taken during prestige 8 — you won't be making this much yet*</p>
+
+  <h2>Equipment</h2>
+  <ul>
+    <li>This is extremely important. Near the end of the map (near caves and guild area) there is a market where you can purchase equipment with amazing buffs — these items are either rings or necklaces.</li>
+    <li>Necklaces - You can wear three necklaces, they buff two currencies: cash and prisms. This is extremely important and you should start off with getting three of the basic ones and move your way up to more expensive ones.</li>
+    <li>Rings - You can wear three rings, and they buff two stats: rune speed and oof.</li>
+    <li>Make sure to get necklaces before going for rings as prism boost is more important for getting more equipment.</li>
+  </ul>
+
+  <h2>Progression</h2>
+  <ul>
+    <li>Similar to the last prestige, since blaze isn't automated yet don't forget to get blaze upgrades.</li>
+    <li>Do your best to reset your tycoon to max reset, giving you cash multiplier.</li>
+    <li>Since the tree also isn't automated, make sure to buy everything again to maximize your gains.</li>
+    <li>Roll tiers: your first buff will give you an oof multiplier, and when you reach tier 15 you can do an awakening giving a cash buff.</li>
+    <li>Don't forget blaze upgrades again (some people miss these).</li>
+    <li>Once in a while also merge factories for maximum benefits (don't max merge).</li>
+    <li>The biggest thing here is to also keep manually upgrading archer and eventually you'll reach the 1e535 oofs.</li>
+  </ul>
+
 </body>
 </html>

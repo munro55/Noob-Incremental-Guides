@@ -5,35 +5,98 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prestige 4-5 – Noob Incremental Guides</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e;
-      --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc;
-    }
-    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1rem 4rem; }
-    .back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .back:hover { color: #fff; }
-    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 900; color: var(--accent); margin-bottom: 0.5rem; }
-    .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
-    .placeholder {
-      max-width: 700px;
-      background: var(--panel); border: 1px dashed var(--border); border-radius: 8px;
-      padding: 3rem 2rem; text-align: center; color: var(--muted);
-    }
-    .placeholder p { margin-bottom: 0.5rem; }
-    .placeholder .note { font-size: 0.8rem; opacity: 0.6; margin-top: 1rem; }
+    :root { --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e; --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc; --green: #4caf50; --yellow: #f5c842; --red: #e8344a; }
+    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1.5rem 5rem; max-width: 900px; margin: 0 auto; }
+    a.back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    a.back:hover { color: #fff; }
+    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 900; color: var(--accent); margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; font-weight: 600; color: var(--yellow); margin: 2rem 0 0.6rem; font-style: italic; text-decoration: underline; }
+    p { line-height: 1.65; margin-bottom: 0.6rem; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; margin-bottom: 0.8rem; }
+    ul li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.3rem; }
+    ol { padding-left: 1.4rem; margin-bottom: 0.8rem; }
+    ol li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.3rem; }
+    .top-grid { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: start; margin-bottom: 1rem; }
+    .prestige-box { background: #000; border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem; min-width: 210px; font-size: 0.82rem; line-height: 1.7; text-align: center; }
+    .prestige-box .title { color: var(--link); font-family: 'Orbitron', sans-serif; font-size: 0.9rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .prestige-box .automates { color: var(--green); }
+    .prestige-box .unlocks { color: var(--yellow); }
+    .prestige-box .multipliers { color: #d44faa; }
+    .prestige-box .req { color: var(--text); margin-top: 0.5rem; }
+    .prestige-box .req span { color: var(--green); font-weight: 700; }
+    .disclaimer { font-weight: 700; color: var(--red); }
+    @media (max-width: 600px) { .top-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <a class="back" href="../index.html">← Back to Home</a>
-  <h1>Prestige 4-5</h1>
-  <p class="subtitle">Noob Incremental Guides</p>
-  <div class="placeholder">
-    <p>📝 This page is coming soon.</p>
-    <p>Content for <strong>Prestige 4-5</strong> will be added here.</p>
-    <p class="note">Edit pages/prestige-4-5.html to add your guide content.</p>
+  <h1>Prestige 4 - 5 Guide (1e255 Oof)</h1>
+
+  <div class="top-grid">
+    <div>
+      <h2>What's New</h2>
+      <ul>
+        <li>Automation for fire gain + upgrades</li>
+        <li>Easy Expedition</li>
+        <li>Tycoon Upgrade Tree</li>
+        <li>Noob Enchants</li>
+        <li>Factories</li>
+      </ul>
+    </div>
+    <div class="prestige-box">
+      <div class="title">Prestige 4</div>
+      <div class="automates">[AUTOMATES] Farmer Noob</div>
+      <div class="automates">[AUTOMATES] Cash Upgrades</div>
+      <div class="unlocks">[UNLOCKS] Tiers + Tiers Awakening</div>
+      <div class="unlocks">[UNLOCKS] Equipment</div>
+      <div class="unlocks">[UNLOCKS] Archer Noob</div>
+      <div class="multipliers">x5 Cash → x35 Cash</div>
+      <div class="multipliers">x6 Blaze → x15 Blaze</div>
+      <div class="multipliers">x25 Fire → x75 Fire</div>
+      <div class="multipliers">x5k Rebirth → x800 Rebirth (approx)</div>
+      <div class="multipliers">x5k Oof → x25k Oof</div>
+      <div class="req">Requirement: <span>1e255 Oof</span></div>
+    </div>
   </div>
+
+  <h2>New Automation</h2>
+  <p>Now, you can let fire upgrade by itself, meaning you don't need the fire button anymore — just don't forget to 'blaze' and get some upgrades as blaze doesn't have automation yet.</p>
+
+  <h2>Easy Expedition</h2>
+  <ul>
+    <li>Send your noobs out in exchange for a chance to get potions, shards, and a rare chance for a geode.</li>
+    <li><span class="disclaimer">Disclaimer:</span> Noobs in expedition DON'T generate any guild points or oofs so there are some drawbacks.</li>
+  </ul>
+
+  <h2>Noob Enchants</h2>
+  <ul>
+    <li>With the codes from the community discord server (13+) or the trello from prestige 0-1 you should have a decent amount of enchant shards.</li>
+    <li>With the Daily and Weekly Quests, you'll always get a good amount of Enchant Tokens.</li>
+    <li>It is recommended to go for all yellow enchants on your noobs, or save the shards if you feel that's right.</li>
+    <li>If you're able to get 'Almighty' or 'Godly' this will be great because it gives a stat boost that even affects prisms, speeding your progression. Even the other 2 rainbow enchants will help you, and don't worry it'll give you a warning if you try to reroll it.</li>
+  </ul>
+
+  <h2>Factories</h2>
+  <ul>
+    <li>In this prestige, factories will be very important — some tiers even boost prisms.</li>
+    <li>You start off with generating T1, and you upgrade the generation with 'cash,' from the 'tycoon.'</li>
+    <li>You can also start merging, but make sure to set the factory bulk merge to at least 10% so that the previous factory can have buffs.</li>
+    <li>With factories, make sure to aim for max benefits from each tier and on to the next, but also make sure not to merge all of the tiers as the previous tiers are still important.</li>
+    <li>This will help you with your prestige as it gives you so many multipliers, and not only that, factories don't reset on prestige so it helps you with your next prestige as well.</li>
+    <li>Don't go for tier 6 or tier 7 factories yet as those won't be needed until later.</li>
+  </ul>
+
+  <h2>Progression</h2>
+  <ul>
+    <li>Start off with the blaze reset since even though fire is automatic, blaze is not — so make sure to get some upgrades from blaze.</li>
+    <li>Do tycoon resets as much as you can to obtain even more cash buffs (5x) every reset, and don't forget to check the starter upgrade tree as it gets reset on prestige.</li>
+    <li>Level up runes whenever you can as they can give powerful buffs.</li>
+    <li>This prestige is mainly about walking back in forth focusing on the starter upgrade tree, tycoon (resetting it), and blaze for the new upgrades.</li>
+    <li>You should get to a x625 Cash multi on the tycoon reset before prestige.</li>
+  </ul>
+
 </body>
 </html>

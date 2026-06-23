@@ -5,35 +5,144 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prestige 7-8 – Noob Incremental Guides</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e;
-      --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc;
-    }
-    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1rem 4rem; }
-    .back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .back:hover { color: #fff; }
-    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 900; color: var(--accent); margin-bottom: 0.5rem; }
-    .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
-    .placeholder {
-      max-width: 700px;
-      background: var(--panel); border: 1px dashed var(--border); border-radius: 8px;
-      padding: 3rem 2rem; text-align: center; color: var(--muted);
-    }
-    .placeholder p { margin-bottom: 0.5rem; }
-    .placeholder .note { font-size: 0.8rem; opacity: 0.6; margin-top: 1rem; }
+    :root { --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e; --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc; --green: #4caf50; --yellow: #f5c842; --red: #e8344a; --purple: #9b59b6; }
+    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1.5rem 5rem; max-width: 900px; margin: 0 auto; }
+    a.back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    a.back:hover { color: #fff; }
+    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 900; color: var(--accent); margin-bottom: 0.5rem; }
+    .disclaimer-top { background: #1a0a0a; border-left: 3px solid var(--red); padding: 0.6rem 1rem; border-radius: 4px; font-size: 0.88rem; margin-bottom: 1.5rem; font-style: italic; }
+    h2 { font-size: 1.15rem; font-weight: 600; color: var(--yellow); margin: 2rem 0 0.6rem; font-style: italic; text-decoration: underline; }
+    p { line-height: 1.65; margin-bottom: 0.6rem; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; margin-bottom: 0.8rem; }
+    ul li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.3rem; }
+    ol { padding-left: 1.4rem; margin-bottom: 0.8rem; }
+    ol li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.4rem; }
+    .top-grid { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: start; margin-bottom: 1rem; }
+    .prestige-box { background: #000; border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem; min-width: 220px; font-size: 0.82rem; line-height: 1.7; text-align: center; }
+    .prestige-box .title { color: var(--link); font-family: 'Orbitron', sans-serif; font-size: 0.9rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .prestige-box .automates { color: var(--green); }
+    .prestige-box .unlocks { color: var(--yellow); }
+    .prestige-box .multipliers { color: #d44faa; }
+    .prestige-box .req { color: var(--text); margin-top: 0.5rem; }
+    .prestige-box .req span { color: var(--green); font-weight: 700; }
+    .highlight { color: var(--link); font-weight: 600; }
+    .highlight-green { color: var(--green); font-weight: 600; }
+    .highlight-yellow { color: var(--yellow); font-weight: 600; }
+    .highlight-red { color: var(--red); font-weight: 600; }
+    .note { font-style: italic; color: var(--muted); font-size: 0.88rem; margin: 0.3rem 0; }
+    .sub-section { background: #0d2044; border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem; margin: 1rem 0; }
+    .sub-section h3 { color: var(--link); font-size: 1rem; margin-bottom: 0.5rem; font-style: italic; text-decoration: underline; }
+    @media (max-width: 600px) { .top-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <a class="back" href="../index.html">← Back to Home</a>
-  <h1>Prestige 7-8</h1>
-  <p class="subtitle">Noob Incremental Guides</p>
-  <div class="placeholder">
-    <p>📝 This page is coming soon.</p>
-    <p>Content for <strong>Prestige 7-8</strong> will be added here.</p>
-    <p class="note">Edit pages/prestige-7-8.html to add your guide content.</p>
+  <h1>Prestige 7 - 8 Guide (1e1000k Oof)</h1>
+  <div class="disclaimer-top">Disclaimer: be aware that on release, prestige 7 was the max prestige, and that there was a lot of content added between prestige 7 and 8. This means that getting to prestige 8 will take a while — prepare to grind.</div>
+
+  <div class="top-grid">
+    <div>
+      <h2>What's New</h2>
+      <ul>
+        <li>Automation for Archer Noob</li>
+        <li>Automation for Blaze upgrades</li>
+        <li>Unlocks Animals</li>
+        <li>Unlocks Cooking Station</li>
+        <li>Unlocks Farm Upgrade Tree</li>
+        <li>Unlocks Medium Expedition</li>
+        <li>Unlocks Coins + Coins Exchanger + Coins Upgrades + Coins Milestones</li>
+      </ul>
+    </div>
+    <div class="prestige-box">
+      <div class="title">Prestige 7</div>
+      <div class="automates">[AUTOMATES] Soldier Noob</div>
+      <div class="unlocks">[UNLOCKS] Noob Lab</div>
+      <div class="unlocks">[UNLOCKS] Hacking Points</div>
+      <div class="unlocks">[UNLOCKS] Lab UI Tree</div>
+      <div class="multipliers">x6 Tier Bulk → x9 Tier Bulk</div>
+      <div class="multipliers">x9 Tier Luck → x12 Tier Luck</div>
+      <div class="multipliers">x100 Cash → x500 Cash</div>
+      <div class="multipliers">x300 Blaze → x999 Blaze</div>
+      <div class="multipliers">x1k Fire → x5k Fire</div>
+      <div class="multipliers">x500k Rebirth → x2M Rebirth</div>
+      <div class="multipliers">x1.55M Oof → x67M Oof</div>
+      <div class="multipliers">x1 Coin → x1.5 Coin</div>
+      <div class="req">Requirement: <span>1.0e1.100k Oof</span></div>
+    </div>
   </div>
+
+  <h2>Automation For Blaze</h2>
+  <p>Now this is fully automated — don't worry about upgrading it anymore as the game automates it.</p>
+
+  <h2>Animals</h2>
+  <ul>
+    <li>You unlock two animals: a cow and a chicken.</li>
+    <li>Cow: the cow generates milk, and you have the option to upgrade it with wheat.</li>
+    <li>Chicken: the chicken generates eggs, and you have the option to upgrade it with bread.</li>
+  </ul>
+
+  <h2>Cooking Station</h2>
+  <ul>
+    <li><span class="highlight-red">Disclaimer:</span> Don't worry about this until you have most noobinials or a high prism generation, which is later during the prestige. You'll probably end up doing this on Prestige 8+; check out the Prestige 8+ guide for more info about cooking station.</li>
+    <li>This is unlocked in the prism upgrade tree, and you unlock the prism upgrade tree from the UI prism upgrade tree.</li>
+    <li>Once you unlock all the recipes in the prism upgrade tree, you can create: cake, cheese, or cookies.</li>
+  </ul>
+
+  <h2>Farm Upgrade Tree</h2>
+  <p>Now, you unlocked a new branch dedicated to giving you buffs for the farm area.</p>
+
+  <h2>Medium Expedition</h2>
+  <ul>
+    <li>Just like easy expedition, you can send a noob out in order to get either prisms, enchant shards, potions, dagger, runes, and an axe.</li>
+    <li>Drawbacks: If you're in a guild you will receive less guild point contribution since your noobs don't generate any oof while in an expedition.</li>
+  </ul>
+
+  <h2>Coins: Exchanger, Upgrades, Milestones</h2>
+  <ul>
+    <li>Coin exchanger: exchange milk and eggs for coins.</li>
+    <li>Coin upgrades</li>
+    <li>Coin milestones: deposit coins for buffs such as increased bulk, rune luck, rune speed, tier luck, egg, and milk multipliers.</li>
+  </ul>
+
+  <h2>Progression</h2>
+  <ol>
+    <li>Head over to your tycoon to max it.</li>
+    <li>Purchase all the upgrades in the Starter Tree.</li>
+    <li>Focus on the bread upgrades to obtain more wheat for the new tree upgrades.</li>
+    <li>Start generating milk and eggs by purchasing cows and chickens.</li>
+    <li>Once you generate a decent amount of eggs and milk, convert them to coins to buy more coin multi, wheat multi, and milestones.</li>
+    <li>Try getting the best tier possible as well for tier awakening.</li>
+    <li>Try to get <span class="highlight-yellow">Divine</span> rune from the advanced rune, and get levels on the <span class="highlight">Universal</span> rune from the super rune.</li>
+    <li>Upgrade your equipment — necklaces should take priority as they give more prism.</li>
+    <li>At this point you should be able to start the farm branch of the upgrade tree.</li>
+  </ol>
+
+  <div class="sub-section">
+    <h3>Extra Add-on for Progression (The slow part of grinding this prestige)</h3>
+    <ol>
+      <li>Keep grinding the levels of the runes, depositing coins in milestones, and doing bread upgrades for more rune luck.</li>
+      <li>Your first main goal is to get <span class="highlight-green">Immortal</span> rune from the basic rune.</li>
+      <li>You should have a prism generation of 20-100k per tick/cycle. Try to focus on Prism Multi in the UI tree as well as t6 factories.</li>
+      <li>After you get 1 Immortal, get it to level 2, then get <span class="highlight-green">Omnipotent</span> from the super rune.</li>
+      <li>After getting 1 Omnipotent, try getting 1 <span class="highlight">Infinite</span> from the advanced rune. After this, upgrade previous runes.</li>
+      <li>Next you'll unlock runes called 'noobinials' — these runes aren't affected by rune luck, only RPS (runes per second).</li>
+      <li>After you level up Immortal, Infinite, and Omnipotent, go for <span class="highlight-red">Shadow</span> from the basic rune.</li>
+      <li><span class="highlight-green">Setting rune luck to '1' (from settings) increases your chance to get a 'noobinial'.</span></li>
+      <li>While grinding for shadow, you should be increasing your prism gain — either from the UI Tree, equipment, or factories.</li>
+      <li>You should be gaining around 200k-2m prisms per tick/cycle.</li>
+      <li>You will want to max out Shadow (level 5), then get <span class="highlight-yellow">Eclipse</span> from the super rune.</li>
+      <li>Upgrade your prism gain, rune bulk and speed from the prism UI tree. At this point, you should be making over a million prisms per tick.</li>
+      <li>After getting max Eclipse, go for <span class="highlight">Abyss</span> in the Advanced Rune.</li>
+      <li>After getting max Abyss, get <span class="highlight-red">Phantom</span> from the basic rune.</li>
+      <li>After getting max Phantom, in this order max these runes: <span class="highlight-yellow">Void</span> (Super Rune), <span class="highlight">Enigma</span> (Advanced Rune), and <span class="highlight-accent" style="color:#d44faa">Primordial</span> (Super Rune).</li>
+      <li>After obtaining primordial, attempt to reach the next awakening — if you can't reach it, get more levels on primordial.</li>
+      <li><span class="highlight-green">Once you're able to afford the prism rune, get it from the prism UI tree. At this point, you should be making over a million prisms per tick.</span></li>
+    </ol>
+    <p class="note">Note*: If your factories aren't balanced correctly by having good oof multipliers in factory 4 & 5 you will be obtaining less oofs. The same is said with prism's in factory 5 and 6.</p>
+  </div>
+
 </body>
 </html>

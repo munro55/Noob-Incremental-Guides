@@ -5,35 +5,125 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prestige 8-9 – Noob Incremental Guides</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e;
-      --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc;
-    }
-    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1rem 4rem; }
-    .back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .back:hover { color: #fff; }
-    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 900; color: var(--accent); margin-bottom: 0.5rem; }
-    .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.5rem; }
-    .placeholder {
-      max-width: 700px;
-      background: var(--panel); border: 1px dashed var(--border); border-radius: 8px;
-      padding: 3rem 2rem; text-align: center; color: var(--muted);
-    }
-    .placeholder p { margin-bottom: 0.5rem; }
-    .placeholder .note { font-size: 0.8rem; opacity: 0.6; margin-top: 1rem; }
+    :root { --bg: #0a1628; --panel: #0d2044; --border: #1a3a6e; --accent: #d44faa; --link: #5bc8f5; --text: #c8dff5; --muted: #7aa3cc; --green: #4caf50; --yellow: #f5c842; --red: #e8344a; }
+    body { background: var(--bg); color: var(--text); font-family: 'Exo 2', sans-serif; min-height: 100vh; padding: 2rem 1.5rem 5rem; max-width: 900px; margin: 0 auto; }
+    a.back { display: inline-block; margin-bottom: 2rem; color: var(--link); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    a.back:hover { color: #fff; }
+    h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 900; color: var(--accent); margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; font-weight: 600; color: var(--yellow); margin: 2rem 0 0.6rem; font-style: italic; text-decoration: underline; }
+    p { line-height: 1.65; margin-bottom: 0.6rem; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; margin-bottom: 0.8rem; }
+    ul li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.3rem; }
+    ol { padding-left: 1.4rem; margin-bottom: 0.8rem; }
+    ol li { line-height: 1.7; font-size: 0.93rem; margin-bottom: 0.4rem; }
+    .top-grid { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: start; margin-bottom: 1rem; }
+    .prestige-box { background: #000; border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.2rem; min-width: 180px; font-size: 0.82rem; line-height: 1.7; text-align: center; }
+    .prestige-box .title { color: var(--link); font-family: 'Orbitron', sans-serif; font-size: 0.9rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .prestige-box .multipliers { color: #d44faa; }
+    .prestige-box .req { color: var(--text); margin-top: 0.5rem; }
+    .prestige-box .req span { color: var(--green); font-weight: 700; }
+    .highlight { color: var(--link); font-weight: 600; }
+    .highlight-green { color: var(--green); font-weight: 600; }
+    .highlight-yellow { color: var(--yellow); font-weight: 600; }
+    .highlight-red { color: var(--red); font-weight: 600; }
+    .highlight-pink { color: var(--accent); font-weight: 600; }
+    .note { font-style: italic; color: var(--muted); font-size: 0.88rem; margin: 0.5rem 0; }
+    .sub-label { font-weight: 600; color: var(--yellow); margin-top: 1rem; margin-bottom: 0.4rem; }
+    @media (max-width: 600px) { .top-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <a class="back" href="../index.html">← Back to Home</a>
-  <h1>Prestige 8-9</h1>
-  <p class="subtitle">Noob Incremental Guides</p>
-  <div class="placeholder">
-    <p>📝 This page is coming soon.</p>
-    <p>Content for <strong>Prestige 8-9</strong> will be added here.</p>
-    <p class="note">Edit pages/prestige-8-9.html to add your guide content.</p>
+  <h1>Prestige 8 - 9 Guide (1.0e1.767k Oof)</h1>
+
+  <div class="top-grid">
+    <div>
+      <h2>What's New</h2>
+      <ul>
+        <li>Automation for Soldier Noob</li>
+        <li>Noob Lab</li>
+        <li>Hacking Points</li>
+        <li>Lab UI Tree</li>
+      </ul>
+    </div>
+    <div class="prestige-box">
+      <div class="title">Prestige 8</div>
+      <div class="multipliers">x9 Tier Bulk</div>
+      <div class="multipliers">x12 Tier Luck</div>
+      <div class="multipliers">x500 Cash</div>
+      <div class="multipliers">x999 Blaze</div>
+      <div class="multipliers">x5k Fire</div>
+      <div class="multipliers">x2M Rebirth</div>
+      <div class="multipliers">x67M Oof</div>
+      <div class="multipliers">x1.5 Coin</div>
+      <div class="req">Requirement: <span>MAX</span></div>
+    </div>
   </div>
+
+  <h2>Cooking Station</h2>
+  <ul>
+    <li>Since the cooking station is extremely expensive, you'll most likely be slowly utilizing it this prestige.</li>
+    <li>Cake: Max 40k (100x Tier Bulk + 10kx Bread)</li>
+    <li>Cheese: Max 1.96k (50x Tier Luck + 1Bx Oof)</li>
+    <li>Cookie: Max 40 (3x Prism + 1.75x Rune Bulk + 1.5x Prism Rune Speed)</li>
+  </ul>
+
+  <h2>Noob Lab</h2>
+  <ul>
+    <li>You've unlocked this new area where you can start off with buying a hacker noob to generate 'hack points.'</li>
+    <li>You then collect these hackpoints in the collection zone using them to either upgrade your Hacker Noobs, or progress in the Hacker Tree.</li>
+  </ul>
+
+  <h2>LAB UI TREE</h2>
+  <ul>
+    <li>You've unlocked a new UI tree dedicated to hack points — it's only accessible within the laboratory area so if you leave the area you won't be able to access it again until you come back.</li>
+    <li>This is similar to the PRISM UI Tree, except now the currency you'll be using is purely 'Hack Points.'</li>
+  </ul>
+  <p class="note">For more info use the Hacker Points guide tab.</p>
+
+  <h2>Hard Expedition</h2>
+  <ul>
+    <li>Just like easy expedition, you can send a noob out in order to get either: prisms, enchant shards, potions, dagger, runes, and an axe.</li>
+    <li>Possible reward: Spear (x3.39 Rune Bulk, x2.17 Prism, x8.19 Hack Points — upgrades Farm Upgrade Tree branch).</li>
+    <li>Requirement: 1.0e1.300k Oof / Tick</li>
+  </ul>
+
+  <h2>W1 Progression</h2>
+  <ol>
+    <li>Start buying the farm plots, get wheat, convert it to bread and buy bread upgrades.</li>
+    <li>Roll tiers and get the highest awakening you can for now.</li>
+    <li>Buy the farm upgrade tree branch.</li>
+    <li>You should be in the new area — the lab. <span class="highlight">Follow the Hacker guide.</span></li>
+    <li>While progressing in this prestige try to get 3 dawn necklaces for maximum prism gain, and 3 veil rings for extra RPS and Oof.</li>
+    <li>The next rune is <span class="highlight-pink">Seraphim's Tear</span> from the Advanced Rune. You can use potions to speed this up. While waiting, upgrade your prism UI tree. Before going for Seraphim's Tear, if your RPS is less than ~400DDe, expect it to take a long time.</li>
+    <li><span class="highlight-green">If you have the exclusive minions (Ghoulax, Zyfley, 0hxsn, and Tehleat) use these minions to max the prism tree.</span></li>
+    <li>Make sure your noobs are sent on expeditions for rare equipment like spear, prisms, potions and enchant tokens.</li>
+    <li>While playing check in on upgrading your cows and chicken and deposit your coins for extra buffs.</li>
+    <li>After getting Seraphim's Tear, roll tiers for a bit and try to get the next awakening.</li>
+    <li>Once you get tier 190 for awakening 5, max your prism tree, then go for <span class="highlight-yellow">'Godshard'</span> from the Prism Rune.</li>
+    <li>Once you've unlocked 'cooking recipes' within the prism tree, aim to have ~80k Cakes. Use those 80k cakes to convert them into <span class="highlight">cookies (max benefits: 40)</span>. After getting 40 cookies, get cake to 40k and cheese to 1.96k.</li>
+    <li>Now focus on maxing out the runes: <span class="highlight-green">Atomic</span> from Basic Rune, <span class="highlight-yellow">Ultimate Shard</span> from the Prism Rune, <span class="highlight">Rootkit</span>, <span class="highlight">Masterkey</span>, and <span class="highlight-red">Stuxnet</span> from Hacker Rune. (Be aware that getting Stuxnet is almost impossible without the spear equipment and maxing out Stuxnet isn't possible yet, but get it as high as you can.)</li>
+    <li>While maxing these runes you should have saved up a lot of prisms — spend these prisms getting 3 galaxy minions.</li>
+    <li>The next runes to go for are: <span class="highlight">Chronos Core</span>, <span class="highlight-pink">Oblivion Sigil</span>, and <span class="highlight">Aetherion</span>. You can unlock these in the hacker tree.</li>
+    <li>You will want to level up <span class="highlight-pink">Oblivion Sigil</span> the most and get <span class="highlight">Chronos Core</span> to level 2 — only get 1 Aetherion.</li>
+  </ol>
+
+  <h2>W2 Progression</h2>
+  <ol>
+    <li>Start with equipping your stat minions (Ghoulax, Zyfley, 0hxsn, Tehleat) from the Minion Pack as these will give you much more water.</li>
+    <li>Focus on getting water upgrades rather than converting water into ice. Make sure to afk on the water pump until you get your first water bucket.</li>
+    <li>This is a rinse and repeat process — after bucket 1, every time you increase your ice gain significantly, go back to snowy rune for the next rarity. Make sure your luck is set to max to get the mid-tier rune.</li>
+    <li>By the time you get the max water bucket tiers, you should have enough oofs to afford the next noob, Fisherman.</li>
+    <li>Manually upgrade the Fisherman as it is not automated.</li>
+    <li>Remember to max out the World 1 runes as much as possible.</li>
+    <li>Occasionally go back to the Snowy rune, providing you an extra oof multi.</li>
+    <li>Max the Water Oof multi upgrade.</li>
+    <li>If you are still stuck on oof gain, afk on tier until around 300+.</li>
+  </ol>
+  <p class="note">Disclaimer: if you don't have spear, getting oofs will be troublesome because you aren't getting as many hacker points which would have given you more stuxnet for more fire + oofs.</p>
+
 </body>
 </html>
